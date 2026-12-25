@@ -4,7 +4,7 @@
 - **Game Version:** Diablo II: Lord of Destruction `1.14d` (`Game.exe` — 3,618,792 bytes)
 - **Type:** Code Editing (Hex / OllyDbg — Overwrite Mode `Ctrl + B`)
 - **Status:** Tested & Working *(All Mercenary Classes, Full Gear, Dual Rings & Amazon Class Weapons)*
-- **Gallery:** [Relocated support with Ultimate Dual-Wield Weapon Overhaul on Imgur](https://imgur.com)
+- **Gallery:** [Relocated support with Ultimate Dual-Wield Weapon Overhaul on Imgur](https://imgur.com/a/VxQI8Fe)
 
 > **Note:** Every single byte in this relocated setup has been entered and verified in-game across all mercenary classes, full gear, dual rings, Amazon class weapons, and combat — both standalone and combined with **Full Mercenaries - Dual-Wield Weapon Overhaul**.
 
