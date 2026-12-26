@@ -25,6 +25,16 @@ A curated collection of standalone, verified machine-code modifications for **Di
 
 ---
 
+## Restored Cut Content & Engine Fixes
+
+1. **[Restored Thief Unique Monster Modifier (`umod ID 24`) & Crash Fixes](./Restored-Thief-UMod-And-Crash-Fixes.md)** *(57 bytes total)*
+   - Unlocks Blizzard's hidden **Thief** (`umod ID 24`) modifier in `Game.exe` (`001A4B07`) and `MonUMod.txt` (70% chance on hit to knock potions out of the player's belt onto the ground).
+   - Includes **Sequence Animation Guard** (`001A30D1` / `001A314C`) to prevent server-side inventory desyncs during skills like *Whirlwind, Zeal, Fury, and Strafe*.
+   - Includes **Tight-Corner `D2Assert` Guard** (`001A31CE`) to prevent the fatal `pTargetRoom != NULL` crash when cornered with no walkable tiles.
+   - Includes full C++ decompilation, OllyDbg assembly breakdown, and customization offsets.
+
+---
+
 ## Memory Map (Zero Overlaps)
 
 | File Offset Range | Module |
