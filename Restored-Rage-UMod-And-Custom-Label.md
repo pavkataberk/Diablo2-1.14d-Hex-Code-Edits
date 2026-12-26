@@ -59,7 +59,6 @@ Since the original **Rage (`0x0D`)** slot in the client string table has no text
 
 > **ATTENTION (Duplicate `"Rage"` Label on `brute2` / Treehead Woodfist):**  
 > If you enable **Rage** in the random modifier pool for all monsters in the game, `brute2` (Treehead Woodfist) will occasionally roll a second random **Rage** modifier on top of its hardcoded one, causing the **"Rage"** label to appear twice under its name *(e.g., `Rage Extra Strong ... Rage`)*. To prevent this duplicate label, make sure to disable its hardcoded `0x0D` modifier (`6A0D` -> `6A00` at `001B2229`) as shown in Step 4 above.
-> * **In-Game Proof:** [In-Game Duplication Example - Imgur](https://imgur.com)
 
 ---
 
