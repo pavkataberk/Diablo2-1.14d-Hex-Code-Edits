@@ -6,6 +6,8 @@
 - **Status:** Tested & Working *(Act 1 Bow + Dagger, Act 2 Hybrid 2H + 1H / 1H + 1H, Act 3 1H / 2H Swords + Shield, Act 5 Full Dual-Wield 1H / 2H, Anti-Deletion Protected)*
 - **Gallery:** [Support with (Relocated - SETUP GREEN 1A) -> All-in-One Hireling Overhaul on Imgur](https://imgur.com)
 
+> 💡 **Note:** Need the consolidated single-cave version (`002CB5C0` - `002CB71F` / 385 bytes) compatible with *All-in-One Hireling Overhaul*? **[Jump to the Relocated & Unified Setup](#alternative-relocated--unified-setup-offset-002cb5c0---002cb71f--385-bytes-total)**
+
 ---
 
 ## Overview & Key Features
@@ -86,4 +88,89 @@ E9AEFFFFFF
 - **Orig:** `CCCCCCCCCCCCCCCCCCCC`
 ```text
 83380074C3E9FD170A00
+```
+## ALTERNATIVE RELOCATED & UNIFIED SETUP (Offset `002CB5C0` - `002CB71F` / 385 Bytes Total)
+
+> **100% Tested & Compatible:** Use this consolidated single-cave version **instead of Steps 1 - 11 above** if you want all four mercenaries (Act 1 + Act 2 + Act 3 + Act 5) merged into one continuous zero-padding block at **`002CB5C0` - `002CB71F`** (352 bytes). Preserves 100% of the exact same logic and Anti-Deletion protection while reducing total size to **385 bytes** and leaving **`002CBA00` - `002CBFFF`** completely untouched for *All-in-One Hireling Overhaul* setups:
+
+---
+
+### 1 (Alt). Act 1 Rogue Client UI ItemType Hook
+* **Offset:** `0008B31B` (VA `0048B31B`) | **Size:** 7 bytes
+* **Orig:** `2D0F010000751B`
+
+```text
+E9930324009090
+```
+
+### 2 (Alt). Act 3 Client UI Allow 2H Swords
+* **Offset:** `0008B373` (VA `0048B373`) | **Size:** 1 byte
+* **Orig:** `74`
+
+```text
+EB
+```
+
+### 3 (Alt). Act 1 Rogue Server ItemType Hook
+* **Offset:** `0014D303` (VA `0054D303`) | **Size:** 5 bytes
+* **Orig:** `3D0F010000`
+
+```text
+E97FE31700
+```
+
+### 4 (Alt). Act 3 Server Allow 2H Swords
+* **Offset:** `0014D356` (VA `0054D356`) | **Size:** 1 byte
+* **Orig:** `74`
+
+```text
+EB
+```
+
+### 5 (Alt). Unified Server Equip Slot Redirect (Left-Hand Hook)
+* **Offset:** `0014CF41` (VA `0054CF41`) | **Size:** 9 bytes
+* **Orig:** `817F04670100008BD8`
+
+```text
+8BD8E978E617009090
+```
+
+### 6 (Alt). Unified All-Mercenaries Equip, ItemType & Protection Code Cave
+* **Offset:** `002CB5C0` (VA `006CB5C0`) | **Size:** 352 bytes
+* **Orig:** `00` zero-padding from `002CB5C0` to `002CB71F`
+
+```text
+8B47043D670100007505E97D19E8FF3D0F010000752A6A20FF750CE8D0E5F5FF85C07512FF750CE8D4D3F5FF85C0750B837DF4007405E96019E8FFE96419E8FF2D3002000083F8017734FF750CE8AED3F5FF85C090908B45F485C0741750E89DD3F5FF85C09090E92F19E8FF9090909090909090E92B19E8FFE9D619E8FF8B47043D52010000753A8B45F485C0743350E86BD3F5FF85C07516FF750CE85FD3F5FF85C0751DE9F118E8FF9090909090FF750CE849D3F5FF85C07507E9DB18E8FF9090E9DD18E8FF3D0F010000740A3D67010000E9701CE8FF6A1B56E810E5F5FF85C0750A6A2056E804E5F5FF85C0E9CA1CE8FF2D0F010000751B6A1B53E8EEE4F5FF85C0750A6A2053E8E2E4F5FF85C0E966FCDBFFE948FCDBFF668178040F017505E958EBF5FF6681780452017505E94BEBF5FF6681780467017505E93EEBF5FF6681780430027505E931EBF5FF6681780431027505E924EBF5FFE928EBF5FF
+```
+
+### 7 (Alt). Dual-Wield Slot Validation Bypass
+* **Offset:** `0023DC8F` (VA `0063DC8F`) | **Size:** 2 bytes
+* **Orig:** `7765`
+
+```text
+EB26
+```
+
+### 8 (Alt). Two-Handed + Off-Hand Protection (Hook)
+* **Offset:** `0022A217` (VA `0062A217`) | **Size:** 5 bytes
+* **Orig:** `833800752C`
+
+```text
+E985000000
+```
+
+### 9 (Alt). Player Return Trampoline
+* **Offset:** `0022A269` (VA `0062A269`) | **Size:** 5 bytes
+* **Orig:** `CCCCCCCCCC`
+
+```text
+E9AEFFFFFF
+```
+
+### 10 (Alt). Two-Handed + Off-Hand Protection (Trampoline to Unified Cave)
+* **Offset:** `0022A2A1` (VA `0062A2A1`) | **Size:** 10 bytes
+* **Orig:** `CCCCCCCCCCCCCCCCCCCC`
+
+```text
+83380074C3E92F140A00
 ```
