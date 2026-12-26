@@ -7,11 +7,13 @@ A curated collection of standalone, verified machine-code modifications for **Di
 
 ## Featured Standalone Overhauls
 
-1. **[Full Mercenaries - Dual-Wield Weapon Overhaul](./Full-Mercenaries-Dual-Wield-Overhaul.md)** *(426 bytes)*
+1. **[Full Mercenaries - Dual-Wield Weapon Overhaul](./Full-Mercenaries-Dual-Wield-Overhaul.md)** *(426 bytes / 385 bytes Unified)*
    - **Act 1 Rogue (`0x10F`):** Bow (Main Hand) + Dagger (Off-Hand).
    - **Act 2 Desert Mercenary (`0x152`):** 2H Spear/Polearm (Main Hand) + 1H Javelin (Off-Hand), or Dual 1H Javelins.
    - **Act 3 Iron Wolf (`0x167`):** Both 1H and 2H Swords alongside a Shield.
    - **Act 5 Barbarian (`0x230 / 0x231`):** Full Dual-Wield (`1H + 1H`, `2H + 1H`, `1H + 2H`, or `2H + 2H` Swords) with Save & Exit anti-deletion protection.
+
+   - **Alternative Relocated & Unified Setup:** Merged into a single continuous cave at `002CB5C0` - `002CB71F` (**385 bytes** total) for 100% compatibility with *All-in-One Hireling Overhaul* setups.
 
 2. **[Full Merc Gear + Dual Rings + Amazon Weapons (Relocated Setup)](./Full-Merc-Gear-Dual-Rings-Relocated.md)** *(291 bytes)*
    - Unlocks **Gloves, Belt, Boots, Amulet, Dual Rings (Left + Right)**, and **Amazon Class Weapons** across all hirelings.
