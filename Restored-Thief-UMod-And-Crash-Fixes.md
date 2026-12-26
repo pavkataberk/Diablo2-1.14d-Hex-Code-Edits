@@ -259,3 +259,14 @@ void __fastcall MONSTER_ThiefSteal(D2GameStrc* pGame, D2UnitStrc* pAttacker, int
 005A323F  .  C2 0800               RETN 8
 ```
 </details>
+
+---
+
+## 6. Custom Extension: Break Equipped Belt / Boots / Gloves (with Zod Rune Protection)
+
+> **Author's Custom Overhaul:** Modifies the Thief mechanic (`MONSTER_ThiefSteal`) so that instead of dropping belt potions, monsters can shatter/unequip the player's **Belt (`0x08`)**, **Boots (`0x09`)**, or **Gloves (`0x0A`)**, while respecting **Zod Rune / Indestructible** protection via a 51-byte Code Cave at `002CBD80`.
+
+| # | Action | VA | File Offset | Original | Modified |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **1** | **Redirect Shatter Break Call to Cave** | `005A319A` | `001A319A` | `E8B1C6FBFF` | `E8E18B1200` |
+| **2** | **Restrict to Belt / Boots / Gloves + Zod Check** | `006CBD80` | `002CBD80` | `00`s *(51 B)* | `80FB08740A80FB09740580FB0A751C515253565757E896DBF5FF5F5E5B5A5985C074088B4D08E9A53AE9FF83C408E9AD73EDFF` |
