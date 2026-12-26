@@ -33,6 +33,10 @@ A curated collection of standalone, verified machine-code modifications for **Di
    - Includes **Tight-Corner `D2Assert` Guard** (`001A31CE`) to prevent the fatal `pTargetRoom != NULL` crash when cornered with no walkable tiles.
    - Includes full C++ decompilation, OllyDbg assembly breakdown, and customization offsets.
 
+2. **[Restored Rage Unique Monster Modifier (`umod ID 13 / 0x0D`) & Custom Display Name](./Restored-Rage-UMod-And-Custom-Label.md)** *(9 bytes core / 27 bytes embedded label)*
+   - Unlocks Blizzard's hidden **Rage** (`umod ID 13`) modifier in `Game.exe` (`001A0675` / `0033C1FC`) and `MonUMod.txt` (75% chance on-damaged to cast **Amplify Damage** onto the attacker).
+   - Includes optional **27-byte Code Cave** at `002CBFA0` (`002CBFA0` - `002CBFBA`) to embed the original UTF-16LE 
+ 
 ---
 
 ## Memory Map (Zero Overlaps)
