@@ -68,3 +68,6 @@ A standalone archive of reverse-engineered routines, cut monster modifiers, hire
 
 ---
 *Note: Always keep a clean backup of your 1.14d Game.exe and apply hex edits in Overwrite mode (Ctrl + B).*
+
+*Usage Terms: Free for personal, non-commercial modding use by the Diablo II community. Commercial use, resale, or paywalled redistribution is strictly prohibited.*
+
