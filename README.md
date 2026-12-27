@@ -1,4 +1,4 @@
-﻿# Diablo II: LoD 1.14d - Hex Code Edits, ASM & Engine Archive
+# Diablo II: LoD 1.14d - Hex Code Edits, ASM & Engine Archive
 
 A standalone archive of reverse-engineered routines, cut monster modifiers, hireling overhauls, vanilla bugfixes, and x86 assembly code caves for **Diablo II: Lord of Destruction 1.14d (Game.exe)**.
 
@@ -9,7 +9,7 @@ A standalone archive of reverse-engineered routines, cut monster modifiers, hire
 * [[1.14d] Reworking Cut "Thief" - Hybrid (Melee Only)](./%5B1.14d%5D%20%5BModder's%20Template%5D%20Reworking%20Cut%20Thief%20-%20Hybrid%20(Melee%20Only).md)
 * [[1.14d] [Template] All Hirelings (Act 1 - 5) - Zero - Delay Combat AI & Custom Tweaks](./%5B1.14d%5D%20%5BTemplate%5D%20All%20Hirelings%20(Act%201%20-%205)%20-%20Zero%20-%20Delay%20Combat%20AI%20%26%20Custom%20Tweaks.md)
 * [[1.14d] [Template] Custom Chat Toggle & Code Cave Architecture](./%5B1.14d%5D%20%5BTemplate%5D%20Custom%20Chat%20Toggle%20%26%20Code%20Cave%20Architecture%20(Example%20-%20rogue%20Lvl%201%20unlock).md)
-* [[1.14d] [Template] Custom Uber Tristram Portal via Anya (/secret Command + Custom lvl 0x89)](./%5B1.14d%5D%20%5BTemplate%5D%20Custom%20Uber%20Tristram%20Portal%20via%20Anya%20(secret%20Command%20%2B%20Custom%20Level%200x89.md)
+* [[1.14d] [Template] Custom Uber Tristram Portal via Anya (/secret Command + Custom lvl 0x89)](./%5B1.14d%5D%20%5BTemplate%5D%20Custom%20Uber%20Tristram%20Portal%20via%20Anya%20%28secret%20Command%20%2B%20Custom%20Level%200x89.md)
 * [[1.14d] [Template] /night - In - Game Night Mode Toggle (Ambient Light Switch)](./%5B1.14d%5D%20%5BTemplate%5D%20night%20-%20In%20-%20Game%20Night%20Mode%20Toggle%20(Ambient%20Light%20Switch).md)
 * [[1.14d] [Template] Town NPC Morph: All Act Mercenaries in Act 1 (/gheed & /npc)](./%5B1.14d%5D%20%5BTemplate%5D%20Town%20NPC%20Morph%20-%20All%20Act%20Mercenaries%20in%20Act%201%20(gheed%20%26%20npc).md)
 * [[1.14d] [Template] Tristram Portal -> Secret Cow Level (Custom Chat Toggle)](./%5B1.14d%5D%20%5BTemplate%5D%20Tristram%20Portal%20-%20Secret%20Cow%20Level%20(Custom%20Chat%20Toggle).md)
@@ -20,7 +20,7 @@ A standalone archive of reverse-engineered routines, cut monster modifiers, hire
 * [[1.14d] Act 2 Desert Mercenary - Hybrid Dual - Wield (2H § 1H Javelin)](./%5B1.14d%5D%20Act%202%20Desert%20Mercenary%20-%20Hybrid%20Dual%20-%20Wield%20(2H%20Vanilla%20%2B%201H%20Javelin%20%26%20%2B1H).md)
 * [[1.14d] All - in - One Hireling Overhaul: Full Gear, Merc - Only Charm & Amazon Weapons](./%5B1.14d%5D%20All%20-%20in%20-%20One%20Hireling%20Overhaul%20-%20Full%20Gear%2C%20Dual%20Rings%2C%20Merc%20-%20Only%20Charm%20%26%20Amazon%20Weapons%20(Zero%20Conflicts).md)
 * [[1.14D] All Classes Dual Wield (Any Two 1H Weapons)](./%5B1.14D%5D%20All%20Classes%20Dual%20Wield%20(Any%20Two%201H%20Weapons)%20-%20Hex%20Edit.md)
-* [[1.14d] Allow Act 1 Rogue Mercenary to Equip Crossbows (Missile Weapons)](./%5B1.14d%5D%20Allow%20Act%201%20Rogue%20Mercenary%20to%20Equip%20Crossbows%20(Missile%20Weapons.md)
+* [[1.14d] Allow Act 1 Rogue Mercenary to Equip Crossbows (Missile Weapons)](./%5B1.14d%5D%20Allow%20Act%201%20Rogue%20Mercenary%20to%20Equip%20Crossbows%20%28Missile%20Weapons.md)
 * [[1.14d] Balanced Crafted & Tempered Drops - Superior Hook (Beginner - Friendly)](./%5B1.14d%5D%20Balanced%20Crafted%20%26%20Tempered%20Drops%20-%20Superior%20Hook%20(Beginner%20-%20Friendly).md)
 * [[1.14d] Complete All - in - One: Ethereal Set & Low Quality Items + Socketed Low Quality + Ethereal Tooltip Fix](./%5B1.14d%5D%20Complete%20All%20-%20in%20-%20One%20-%20Ethereal%20Set%20%26%20Low%20Quality%20Items%20%2B%20Socketed%20Low%20Quality%20%2B%20Ethereal%20Tooltip%20Fix.md)
 * [[1.14d] Disarm Thief Modifier](./%5B1.14d%5D%20Disarm%20Thief%20Modifier.md)
@@ -55,16 +55,3 @@ A standalone archive of reverse-engineered routines, cut monster modifiers, hire
 * [[1.14d] Socketed Throwing Weapons (cube) + Repair Durability from Rune & Replenish Quantity Fix](./%5B1.14d%5D%20Socketed%20Throwing%20Weapons%20(cube)%20%2B%20Repair%20Durability%20from%20Rune%20%26%20Replenish%20Quantity%20Fix.md)
 * [[1.14d] Sonic Mode - "Real - Time Movement Speed Toggle" (Chat Command)](./%5B1.14d%5D%20Sonic%20Mode%20-%20Real%20-%20Time%20Movement%20Speed%20Toggle%20(Chat%20Command).md)
 * [[1.14d] Thief Monster Modifier - Server - Side Function Breakdown](./%5B1.14d%5D%20Thief%20Monster%20Modifier%20-%20Server%20-%20Side%20Function%20Breakdown.md)
-* [[1.14d] Total Crafted & Tempered Overhaul: Gamble, Imbue, World Drops & Affix Generators (No Conflicts)](./%5B1.14d%5D%20Total%20Crafted%20%26%20Tempered%20Overhaul%20-%20Gamble%2C%20Imbue%2C%20World%20Drops%20%26%20Affix%20Generators%20(No%20Conflicts).md)
-* [[1.14d] Total Ethereal Overhaul: NPC Repair, Solid Textures & Stealth Tooltips](./%5B1.14d%5D%20Total%20Ethereal%20Overhaul%20-%20NPC%20Repair%2C%20Solid%20Textures%20%26%20Stealth%20Tooltips.md)
-* [[1.14d] /undying - Crafted & Tempered Drops Toggle (Gamer Edition)](./%5B1.14d%5D%20undying%20-%20Crafted%20%26%20Tempered%20Drops%20Toggle%20(Gamer%20Edition).md)
-* [[1.14d] /undying - Final Combined Modder's Testing Tool (Run + Gold + God + Gamble)](./%5B1.14d%5D%20undying%20-%20Final%20Combined%20Modder's%20Testing%20Tool%20(Run%20%2B%20Gold%20%2B%20God%20%2B%20Gamble).md)
-* [[1.14d] Unlimited Quest Rewards Collection (Larzuk, Charsi, Anya & Level 1 Rogue)](./%5B1.14d%5D%20Unlimited%20Quest%20Rewards%20Collection%20(Larzuk%2C%20Charsi%2C%20Anya%20%26%20Level%201%20Rogue).md)
-* [[1.14d] Vanilla Bugfixes: Fire Enchanted (Nightmare) Bug & Paladin (Charge) Lock Fix](./%5B1.14d%5D%20Vanilla%20Bugfixes%20-%20Fire%20Enchanted%20(Nightmare)%20Bug.md)
-* [[1.14d] Zy - El Style /players 1 - 32 (HP Only - Vanilla XP, Drops & Bosses)](./%5B1.14d%5D%20Zy%20-%20El%20Style%20players%201%20-%2032%20(HP%20Only%20-%20Vanilla%20XP%2C%20Drops%20%26%20Bosses).md)
-* [10x13 Stash, 10x12 Cube, 5x10 Inventory & Full Mercenary Equipment](./10x13%20Stash%2C%2010x12%20Cube%2C%205x10%20Inventory%20%26%20Full%20Mercenary%20Equipment.md)
-* [[1.14d Hex Mod] Direct Hellfire Torch & Standard of Heroes Drop (No Uber Tristram / No 3 - Boss Kill Required - 7 Bytes)](./D2%201.14d%20Hex%20Mod%20-%20Direct%20Hellfire%20Torch%20%26%20Standard%20of%20Heroes%20Drop%20(No%20Uber%20Tristram%20%20No%203%20-%20Boss%20Kill%20Required.md)
-* [[1.14d] Single Player Uber Boss & Custom Monster Spawner - Standalone](./D2%201.14d%20Hex%20Mod%20-%20Uber%20Boss%20Spawner%20%26%20THE%20FAN%20HOOK%208%20-%20Way%20Roulette%20(LOCKED%20%26%20Hardcore%20-%20Safe).md)
-
----
-*Note: Always keep a clean backup of your 1.14d Game.exe and apply hex edits in Overwrite mode (Ctrl + B).*
