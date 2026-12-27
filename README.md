@@ -65,6 +65,7 @@ A standalone archive of reverse-engineered routines, cut monster modifiers, hire
 * [10x13 Stash, 10x12 Cube, 5x10 Inventory & Full Mercenary Equipment](./10x13%20Stash%2C%2010x12%20Cube%2C%205x10%20Inventory%20%26%20Full%20Mercenary%20Equipment.md)
 * [[1.14d Hex Mod] Direct Hellfire Torch & Standard of Heroes Drop (No Uber Tristram / No 3 - Boss Kill Required - 7 Bytes)](./D2%201.14d%20Hex%20Mod%20-%20Direct%20Hellfire%20Torch%20%26%20Standard%20of%20Heroes%20Drop%20%28No%20Uber%20Tristram%20%20No%203%20-%20Boss%20Kill%20Required.md)
 * [[1.14d] Single Player Uber Boss & Custom Monster Spawner - Standalone](./D2%201.14d%20Hex%20Mod%20-%20Uber%20Boss%20Spawner%20%26%20THE%20FAN%20HOOK%208%20-%20Way%20Roulette%20%28LOCKED%20%26%20Hardcore%20-%20Safe%29.md)
+* [[1.14d] [WIP / TEST] Combined Hireling Overhaul: Full Gear, Dual Rings, Amazon Weapons & Act 5 Barbarian All 1H Melee Dual-Wield](./%5B1.14d%5D%20%5BWIP/%5B1.14d%5D%20%5BWIP%20-%20TEST%5D%20Combined%20Hireling%20Overhaul%20-%20Full%20Gear%2C%20Dual%20Rings%2C%20Amazon%20Weapons%20%26%20Act%205%20Barbarian%20All%201H%20Melee%20Dual-Wield.md)
 
 ---
 *Note: Always keep a clean backup of your 1.14d Game.exe and apply hex edits in Overwrite mode (Ctrl + B).*
