@@ -2,7 +2,7 @@
 
 A standalone archive of reverse-engineered routines, cut monster modifiers, hireling overhauls, vanilla bugfixes, and x86 assembly code caves for **Diablo II: Lord of Destruction 1.14d (Game.exe)**.
 
-## Available Guides (61)
+## Available Guides (62)
 
 * [[1.14d] - Full Single Player + Uber Tristram (1v1 Roulette - Lvl 136)](./%5B1.14d%5D%20-%20Full%20Single%20Player%20%2B%20Uber%20Tristram%20%281v1%20Roulette%20-%20Lvl%20136%29.md)
 * [[1.14d] [Modders - Code Cave] Dynamic NPC Morph & Custom Quest Finale](./%5B1.14d%5D%20%5BCode%20Cave%20%20CE%5D%20Flag%20-%20Gated%20Event%20Blueprint%20-%20Dynamic%20NPC%20Morph%2C%20Custom%20Portal%20Spawn%20%26%20Server%20-%20Side%20Quest%20Completion.md)
