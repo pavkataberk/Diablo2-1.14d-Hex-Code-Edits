@@ -1,6 +1,6 @@
 # Diablo II: LoD 1.14d - Hex Code Edits, ASM & Engine Archive
 
-A standalone archive of reverse-engineered routines, cut monster modifiers, hireling overhauls, vanilla bugfixes, and x86 assembly code caves for **Diablo II: Lord of Destruction 1.14d (Game.exe)**.
+A standalone archive of reverse - engineered routines, cut monster modifiers, hireling overhauls, vanilla bugfixes, and x86 assembly code caves for **Diablo II: Lord of Destruction 1.14d (Game.exe)**.
 
 ## Available Guides (63)
 
