@@ -153,5 +153,3 @@ Includes cleaned Skill Tree backgrounds and +1 extra skill icon per class for mo
 **Note:** External link used due to forum attachment limits; full inventory + optional files for modders.
 
 https://www.mediafire.com/file/pvsjeg5vy43amtr/data_personal.zip/file
-
-**Note:** buysell.DC6 is attached separately here because it cannot be included inside data_inv_noSkillTree.zip. It is optional, though color - matched to this inventory.
