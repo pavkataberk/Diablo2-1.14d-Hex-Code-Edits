@@ -1,0 +1,168 @@
+# [1.14d] Full Mercenaries - Dual-Wield Overhaul + Act 5 Weapon Master
+*(390 Bytes Total / Zero .txt Edits)*
+
+**Game Version:** Diablo II: Lord of Destruction 1.14d (`Game.exe` - 3,618,792 bytes)  
+**Type:** Code Editing (Hex / OllyDbg)  
+**Status:** Tested & Working *(100% Standalone — compatible with Full Merc Gear & Dual Rings at `002CB728 - 002CB800` without relocation)*
+
+---
+
+## Overview & Key Features
+
+* **Act 1 Rogue Dual-Wield (`0x10F`):** Allows Act 1 Rogue Mercenaries to equip a Bow in the Main Hand alongside a Dagger in the Off-Hand simultaneously.
+* **Act 2 Desert Mercenary Hybrid Dual-Wield (`0x152`):** Allows Act 2 Desert Mercenaries to equip a 2H Spear or Polearm in the Main Hand alongside a 1H Javelin in the Off-Hand, or Dual 1H Javelins (`1H + 1H`).
+* **Act 3 Iron Wolf Sword & Shield / Dual-Wield (`0x167`):** Unlocks 1- or 2-handed sword behavior for Act 3 Iron Wolves, allowing them to wield both 1H Swords and 2H Swords alongside a Shield, or Dual Swords.
+* **Act 5 Barbarian Weapon Master (`0x230` / `0x231`):** Turns Act 5 Barbarians into true Weapon Masters capable of wielding **any 1H + 1H weapon combination** (Axes, Maces, Flails, Scepters, Wands, Daggers, Swords) **PLUS** all existing sword combinations (`1H+1H`, `2H+1H`, `2H+2H`).
+* **Class-Specific Isolation & Anti-Deletion Protection:** Checks mercenary class ID (`dwTxtFileNo`) rather than weapon types — prevents item deletion across Act changes and Save/Exit even with custom `.txt` weapons, while keeping all player classes 100% vanilla.
+
+---
+
+## Hex Edits (`1.14d Game.exe` — Overwrite Mode `Ctrl + B`)
+
+**1. Act 1 Rogue Client UI ItemType Hook — Offset `0008B31B` (VA `0048B31B`) / 7 bytes**  
+*(Orig: `2D0F010000751B`)*
+```text
+E9930324009090
+```
+
+**2. Act 3 Client UI Allow 2H Swords — Offset `0008B373` (VA `0048B373`) / 1 byte**  
+*(Orig: `74`)*
+```text
+EB
+```
+
+**3. Act 5 Client UI All 1H Weapons Highlight (Block 1) — Offset `0008B398` (VA `0048B398`) / 12 bytes**  
+*(Orig: `2D30020000741F83E80175D1`)*
+```text
+2D3002000083F801761CEBD1
+```
+
+**4. Act 5 Client UI All 1H Weapons Highlight (Block 2) — Offset `0008B3B7` (VA `0048B3B7`) / 9 bytes**  
+*(Orig: `6A47E977FFFFFF6A1C`)*
+```text
+6A1EE9A3FFFFFF6A2E
+```
+
+**5. Act 1 Rogue Server ItemType Hook — Offset `0014D303` (VA `0054D303`) / 5 bytes**  
+*(Orig: `3D0F010000`)*
+```text
+E97FE31700
+```
+
+**6. Act 3 Server Allow 2H Swords — Offset `0014D356` (VA `0054D356`) / 1 byte**  
+*(Orig: `74`)*
+```text
+EB
+```
+
+**7a. Act 5 Server ItemType Table (Route `0x230` & `0x231`) — Offset `0014D2E7` (VA `0054D2E7`) / 1 byte**  
+*(Orig: `74`)*
+```text
+76
+```
+
+**7b. Act 5 Server ItemType Table (Allow All Weapons `0x2E`) — Offset `0014D35B` (VA `0054D35B`) / 1 byte**  
+*(Orig: `1C`)*
+```text
+2E
+```
+
+**7c. Act 5 Server ItemType Table (Fallback Weapon `0x2E`) — Offset `0014D376` (VA `0054D376`) / 1 byte**  
+*(Orig: `47`)*
+```text
+2E
+```
+
+**8. Unified Server Equip Slot Redirect (Left-Hand Hook) — Offset `0014CF41` (VA `0054CF41`) / 9 bytes**  
+*(Orig: `817F04670100008BD8`)*
+```text
+8BD8E978E617009090
+```
+
+**9. Unified All-Mercenaries Equip, ItemType & Protection Code Cave — Offset `002CB5C0` (VA `006CB5C0`) / 352 bytes**  
+*(Orig: `00` zero-padding from `002CB5C0` to `002CB71F`)*
+```text
+8B47043D670100007505E97D19E8FF3D0F010000752A6A20FF750CE8D0E5F5FF85C07512FF750CE8D4D3F5FF85C0750B837DF4007405E96019E8FFE96419E8FF2D3002000083F8017734FF750CE8AED3F5FF85C090908B45F485C0741750E89DD3F5FF85C09090E92F19E8FF9090909090909090E92B19E8FFE9D619E8FF8B47043D52010000753A8B45F485C0743350E86BD3F5FF85C07516FF750CE85FD3F5FF85C0751DE9F118E8FF9090909090FF750CE849D3F5FF85C07507E9DB18E8FF9090E9DD18E8FF3D0F010000740A3D67010000E9701CE8FF6A1B56E810E5F5FF85C0750A6A2056E804E5F5FF85C0E9CA1CE8FF2D0F010000751B6A1B53E8EEE4F5FF85C0750A6A2053E8E2E4F5FF85C0E966FCDBFFE948FCDBFF668178040F017505E958EBF5FF6681780452017505E94BEBF5FF6681780467017505E93EEBF5FF6681780430027505E931EBF5FF6681780431027505E924EBF5FFE928EBF5FF
+```
+
+**10. Dual-Wield Slot Validation Bypass — Offset `0023DC8F` (VA `0063DC8F`) / 2 bytes**  
+*(Orig: `7765`)*
+```text
+EB26
+```
+
+**11. Two-Handed + Off-Hand Protection (Hook) — Offset `0022A217` (VA `0062A217`) / 5 bytes**  
+*(Orig: `833800752C`)*
+```text
+E985000000
+```
+
+**12. Player Return Trampoline — Offset `0022A269` (VA `0062A269`) / 5 bytes**  
+*(Orig: `CCCCCCCCCC`)*
+```text
+E9AEFFFFFF
+```
+
+**13. Two-Handed + Off-Hand Protection (Trampoline to Unified Cave) — Offset `0022A2A1` (VA `0062A2A1`) / 10 bytes**  
+*(Orig: `CCCCCCCCCCCCCCCCCCCC`)*
+```text
+83380074C3E92F140A00
+```
+
+---
+
+## Technical Breakdown & Assembly Disassembly
+
+```asm
+; ==============================================================================
+; 1. Act 5 Weapon Master - Server ItemType & Client UI Overrides
+; ==============================================================================
+; Server ItemType Table (0054D2E7 - 0054D376):
+0054D2E7 : 76 XX          - JBE short ...        ; Routes both Act 5 IDs (0x230 & 0x231) into weapon check
+0054D35B : 6A 2E          - PUSH 2E              ; Replaces 0x1C (Sword) with 0x2E (All Weapons)
+0054D376 : 6A 2E          - PUSH 2E              ; Replaces 0x47 (Primal Helm) fallback with 0x2E (All Weapons)
+
+; Client UI Inventory Slot Highlighting (0048B398 - 0048B3B7):
+0048B398 : 2D 30020000    - SUB EAX, 230         ; Checks Act 5 Barbarian IDs (0x230 - 0x231)
+0048B39D : 83 F8 01       - CMP EAX, 1
+0048B3A0 : 76 1C          - JBE short 0048B3BE   ; Jumps to 1H Weapon Highlight
+0048B3A2 : EB D1          - JMP short 0048B375
+0048B3B7 : 6A 1E          - PUSH 1E              ; Highlights 1H Weapon slots
+0048B3B9 : E9 A3FFFFFF    - JMP 0048B361
+0048B3BE : 6A 2E          - PUSH 2E              ; Allows all weapon types in UI cursor check
+
+; ==============================================================================
+; 2. Unified All-Mercenaries Code Cave (VA 006CB5C0 / File Offset 002CB5C0)
+; ==============================================================================
+; [Part A] Left-Hand / Off-Hand Equip Slot Routing (Hooked from 0054CF41):
+006CB5C0 : 8B 47 04       - MOV EAX, [EDI+04]    ; Load Mercenary Class ID (dwTxtFileNo)
+006CB5C3 : 3D 67010000    - CMP EAX, 167         ; Act 3 Iron Wolf?
+006CB5C8 : 75 05          - JNE short 006CB5CF
+006CB5CA : E9 7D19E8FF    - JMP 0054CF4C         ; Route to Act 3 Sword/Shield handler
+
+006CB5CF : 3D 0F010000    - CMP EAX, 10F         ; Act 1 Rogue?
+006CB5D4 : 75 2A          - JNE short 006CB600
+006CB5D6 : 6A 20          - PUSH 20              ; Check if item is Dagger (0x20)
+...                       ; Enables Bow (Main) + Dagger (Off-Hand)
+
+006CB600 : 2D 30020000    - SUB EAX, 230         ; Act 5 Barbarian (0x230 or 0x231)?
+006CB605 : 83 F8 01       - CMP EAX, 1
+006CB608 : 77 34          - JA short 006CB63E
+...                       ; Unlocks Dual-Wield Off-Hand slot + free weapon swapping
+
+006CB63E : 8B 47 04       - MOV EAX, [EDI+04]
+006CB641 : 3D 52010000    - CMP EAX, 152         ; Act 2 Desert Mercenary?
+...                       ; Enables 2H Spear/Polearm + 1H Javelin, or Dual Javelins
+
+; [Part B] Act 1 & Act 3 ItemType Overrides (Hooked from 0054D303 & 0048B31B):
+006CB680 : 3D 0F010000    - CMP EAX, 10F         ; Server & Client checks for Bow (0x1B) + Dagger (0x20)
+
+; [Part C] Class-Based Anti-Deletion Protection (Hooked via 0062A217 -> 0062A2A1):
+006CB6DB : 66 81 78 04 0F01 - CMP WORD PTR [EAX+04], 10F ; Act 1 Rogue -> Skip off-hand strip
+006CB6E6 : 66 81 78 04 5201 - CMP WORD PTR [EAX+04], 152 ; Act 2 Guard -> Skip off-hand strip
+006CB6F1 : 66 81 78 04 6701 - CMP WORD PTR [EAX+04], 167 ; Act 3 Wolf  -> Skip off-hand strip
+006CB6FC : 66 81 78 04 3002 - CMP WORD PTR [EAX+04], 230 ; Act 5 Barb1 -> Skip off-hand strip
+006CB707 : 66 81 78 04 3102 - CMP WORD PTR [EAX+04], 231 ; Act 5 Barb2 -> Skip off-hand strip
+006CB712 : E9 28EBF5FF      - JMP 0062A269               ; Vanilla behavior for all other units
+```
+
