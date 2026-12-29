@@ -1,3 +1,5 @@
 theme: jekyll-theme-hacker
 plugins:
   - jekyll-sitemap
+url: "https://pavkataberk.github.io"
+baseurl: "/Diablo2-1.14d-Hex-Code-Edits-undying_ex"
