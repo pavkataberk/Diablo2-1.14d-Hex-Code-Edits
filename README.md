@@ -69,6 +69,8 @@ A standalone archive of reverse - engineered routines, cut monster modifiers, hi
 * [[1.14d] Combined Hireling Overhaul: Full Gear, Dual Rings, Amazon Weapons & Act 5 Barbarian All 1H Melee Dual-Wield](./%5B1.14d%5D%20Combined%20Hireling%20Overhaul%20-%20Full%20Gear%2C%20Dual%20Rings%2C%20Amazon%20Weapons%20%26%20Act%205%20Barbarian%20All%201H%20Melee%20Dual-Wield.md)
 * [[1.14d] Engine Fix: ACCESS_VIOLATION at 0x004DE47E (ptRoom == NULL Crash Guard)](./%5B1.14d%5D%20Engine%20Fix%20-%20ACCESS_VIOLATION%20at%200x004DE47E%20%28ptRoom%20%3D%3D%20NULL%20Crash%20Guard%29.md)
 * [[1.14d] Full Mercenaries - Dual-Wield Overhaul + Act 5 Weapon Master](<./[1.14d] Full Mercenaries - Dual-Wield Overhaul + Act 5 Weapon Master.md>)
+* * [[1.14d] My Brothers Have Escaped You! - Double Mephisto (Independent AI & Double Loot)](./%5B1.14d%5D%20My%20Brothers%20Have%20Escaped%20You!%20-%20Double%20Mephisto%20%28Independent%20AI%20%26%20Double%20Loot%29.md)
+
 
 *Note: Always keep a clean backup of your 1.14d Game.exe and apply hex edits in Overwrite mode (Ctrl + B).*
 
