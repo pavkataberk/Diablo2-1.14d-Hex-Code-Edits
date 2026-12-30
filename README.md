@@ -3,7 +3,7 @@
 
 A standalone archive of reverse - engineered routines, cut monster modifiers, hireling overhauls, vanilla bugfixes, and x86 assembly code caves for **Diablo II: Lord of Destruction 1.14d (Game.exe)**.
 
-## Available Guides (65)
+## Available Guides (66)
 
 * [[1.14d] - Full Single Player + Uber Tristram (1v1 Roulette - Lvl 136)](./%5B1.14d%5D%20-%20Full%20Single%20Player%20%2B%20Uber%20Tristram%20%281v1%20Roulette%20-%20Lvl%20136%29.md)
 * [[1.14d] [Modders - Code Cave] Dynamic NPC Morph & Custom Quest Finale](./%5B1.14d%5D%20%5BCode%20Cave%20%20CE%5D%20Flag%20-%20Gated%20Event%20Blueprint%20-%20Dynamic%20NPC%20Morph%2C%20Custom%20Portal%20Spawn%20%26%20Server%20-%20Side%20Quest%20Completion.md)
@@ -70,6 +70,7 @@ A standalone archive of reverse - engineered routines, cut monster modifiers, hi
 * [[1.14d] Engine Fix: ACCESS_VIOLATION at 0x004DE47E (ptRoom == NULL Crash Guard)](./%5B1.14d%5D%20Engine%20Fix%20-%20ACCESS_VIOLATION%20at%200x004DE47E%20%28ptRoom%20%3D%3D%20NULL%20Crash%20Guard%29.md)
 * [[1.14d] Full Mercenaries - Dual-Wield Overhaul + Act 5 Weapon Master](<./[1.14d] Full Mercenaries - Dual-Wield Overhaul + Act 5 Weapon Master.md>)
 * [[1.14d] My Brothers Have Escaped You! - Double Mephisto (Independent AI & Double Loot)](./%5B1.14d%5D%20My%20Brothers%20Have%20Escaped%20You!%20-%20Double%20Mephisto%20%28Independent%20AI%20%26%20Double%20Loot%29.md)
+* [[1.14d] Disable Orifice & Duriel's Lair Open (No Staff Required)](./%5B1.14d%5D%20Disable%20Orifice%20%26%20Duriel%27s%20Lair%20Open%20%28No%20Staff%20Required%29.md)
 
 
 *Note: Always keep a clean backup of your 1.14d Game.exe and apply hex edits in Overwrite mode (Ctrl + B).*
