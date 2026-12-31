@@ -77,3 +77,4 @@ A standalone archive of reverse - engineered routines, cut monster modifiers, hi
 
 *Usage Terms: Free for personal, non - commercial modding use by the Diablo II community. Commercial use, resale, or paywalled redistribution is strictly prohibited.*
 
+*Created & maintained by **undying_ex***
