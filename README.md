@@ -72,7 +72,7 @@ dual - ring & full - equipment hireling overhauls, vanilla bugfixes, and x86 ass
 * [[1.14d] Full Mercenaries - Dual-Wield Overhaul + Act 5 Weapon Master](<./[1.14d] Full Mercenaries - Dual-Wield Overhaul + Act 5 Weapon Master.md>)
 * [[1.14d] My Brothers Have Escaped You! - Double Mephisto (Independent AI & Double Loot)](./%5B1.14d%5D%20My%20Brothers%20Have%20Escaped%20You!%20-%20Double%20Mephisto%20%28Independent%20AI%20%26%20Double%20Loot%29.md)
 * [[1.14d] Disable Orifice & Duriel's Lair Open (No Staff Required)](./%5B1.14d%5D%20Disable%20Orifice%20%26%20Duriel%27s%20Lair%20Open%20%28No%20Staff%20Required%29.md)
-* [[1.14d] Paid & Scaling Deckard Cain + Stash Mass Identify](./%5B1.14d%5D%20Paid%20%26%20Scaling%20Deckard%20Cain%20%2B%20Stash%20Mass%20Identify.md)
+* [[1.14d] Deckard Cain Pays YOU for Identifying + Stash Mass Identify](./%5B1.14d%5D%20Deckard%20Cain%20Pays%20YOU%20for%20Identifying%20%2B%20Stash%20Mass%20Identify.md)
 
 *Note: Always keep a clean backup of your 1.14d Game.exe and apply hex edits in Overwrite mode (Ctrl + B).*
 
