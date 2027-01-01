@@ -4,7 +4,7 @@
 A standalone archive by **undying_ex** featuring reverse - engineered routines, cut monster modifiers, dual - wield,
 dual - ring & full - equipment hireling overhauls, vanilla bugfixes, and x86 assembly code caves for **Diablo II: Lord of Destruction 1.14d (Game.exe)**.
 
-## Available Guides (67)
+## Available Guides (68)
 
 * [[1.14d] - Full Single Player + Uber Tristram (1v1 Roulette - Lvl 136)](./%5B1.14d%5D%20-%20Full%20Single%20Player%20%2B%20Uber%20Tristram%20%281v1%20Roulette%20-%20Lvl%20136%29.md)
 * [[1.14d] [Modders - Code Cave] Dynamic NPC Morph & Custom Quest Finale](./%5B1.14d%5D%20%5BCode%20Cave%20%20CE%5D%20Flag%20-%20Gated%20Event%20Blueprint%20-%20Dynamic%20NPC%20Morph%2C%20Custom%20Portal%20Spawn%20%26%20Server%20-%20Side%20Quest%20Completion.md)
@@ -73,6 +73,7 @@ dual - ring & full - equipment hireling overhauls, vanilla bugfixes, and x86 ass
 * [[1.14d] My Brothers Have Escaped You! - Double Mephisto (Independent AI & Double Loot)](./%5B1.14d%5D%20My%20Brothers%20Have%20Escaped%20You!%20-%20Double%20Mephisto%20%28Independent%20AI%20%26%20Double%20Loot%29.md)
 * [[1.14d] Disable Orifice & Duriel's Lair Open (No Staff Required)](./%5B1.14d%5D%20Disable%20Orifice%20%26%20Duriel%27s%20Lair%20Open%20%28No%20Staff%20Required%29.md)
 * [[1.14d] Deckard Cain Pays YOU for Identifying + Stash Mass Identify](./%5B1.14d%5D%20Deckard%20Cain%20Pays%20YOU%20for%20Identifying%20%2B%20Stash%20Mass%20Identify.md)
+* [[1.14d] Reduced Equipment Durability Loss Rate (5x Slower Weapons & 4x Slower Armor)](./%5B1.14d%5D%20Reduced%20Equipment%20Durability%20Loss%20Rate%20%285x%20Slower%20Weapons%20%26%204x%20Slower%20Armor%29.md)
 
 *Note: Always keep a clean backup of your 1.14d Game.exe and apply hex edits in Overwrite mode (Ctrl + B).*
 
