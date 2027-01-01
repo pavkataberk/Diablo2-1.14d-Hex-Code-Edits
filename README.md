@@ -74,7 +74,7 @@ dual - ring & full - equipment hireling overhauls, vanilla bugfixes, and x86 ass
 66. * [[1.14d] Disable Orifice & Duriel's Lair Open (No Staff Required)](./%5B1.14d%5D%20Disable%20Orifice%20%26%20Duriel%27s%20Lair%20Open%20%28No%20Staff%20Required%29.md)
 67. * [[1.14d] Deckard Cain Pays YOU for Identifying + Stash Mass Identify](./%5B1.14d%5D%20Deckard%20Cain%20Pays%20YOU%20for%20Identifying%20%2B%20Stash%20Mass%20Identify.md)
 68. * [[1.14d] Reduced Equipment Durability Loss Rate (5x Slower Weapons & 4x Slower Armor)](./%5B1.14d%5D%20Reduced%20Equipment%20Durability%20Loss%20Rate%20%285x%20Slower%20Weapons%20%26%204x%20Slower%20Armor%29.md)
-69. * [[1.14d] Reduced Ammo & Throwing Quantity Loss Rate - 10x Slower](./%5B1.14d%5D%20Reduced%20Ammo%20%26%20Throwing%20Quantity%20Loss%20Rate%20-%2010x%20Slower.md)
+69. * 69. * [[1.14d] Reduced Throwing Quantity Loss Rate (10x Slower) & Infinite Ammo](./%5B1.14d%5D%20Reduced%20Throwing%20Quantity%20Loss%20Rate%20%2810x%20Slower%29%20%26%20Infinite%20Ammo.md)
 
 *Note: Always keep a clean backup of your 1.14d Game.exe and apply hex edits in Overwrite mode (Ctrl + B).*
 
